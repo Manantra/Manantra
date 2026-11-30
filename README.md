@@ -116,11 +116,11 @@ Automatically gathered from my merged pull requests in other people's repositori
 
 ### Recently active original repositories
 
-- **[ha-infuse](https://github.com/Manantra/ha-infuse)** — Infuse Now Playing for Home Assistant — local playback monitoring and multi-device dashboards
+- **[PlaySync](https://github.com/Manantra/PlaySync)** — A macOS menu bar client for PlayStation game activity in Discord.
 - **[ha-lens](https://github.com/Manantra/ha-lens)** — Open-source project
+- **[ha-infuse](https://github.com/Manantra/ha-infuse)** — Infuse Now Playing for Home Assistant — local playback monitoring and multi-device dashboards
 - **[ha-infuse-cards](https://github.com/Manantra/ha-infuse-cards)** — Home Assistant Marketplace dashboard cards for Infuse Now Playing
 - **[home-assistant-bresser-rex](https://github.com/Manantra/home-assistant-bresser-rex)** — Unofficial Home Assistant integration for BRESSER REX and FlashForge Adventurer III 3D printers.
-- **[echo-dot-crumpet-research](https://github.com/Manantra/echo-dot-crumpet-research)** — Read-only reverse engineering research on Amazon Echo Dot 3rd Gen Refresh \(Crumpet/C78MP8\)
 
 <sub>Automated snapshot from the GitHub API. Updates arrive as draft pull requests and are published only after review.</sub>
 <!-- PROFILE_ACTIVITY:END -->
